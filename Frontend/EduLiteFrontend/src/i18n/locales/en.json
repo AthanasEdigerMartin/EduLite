@@ -557,6 +557,19 @@
       "minutesAgo": "{{count}} minutes ago",
       "hoursAgo": "{{count}} hours ago",
       "daysAgo": "{{count}} days ago"
+    },
+    "list": {
+      "myTitle": "My Enrolled Courses",
+      "publicTitle": "Explore Public Courses",
+      "mySubtitle": "Manage and access all your registered learning materials",
+      "publicSubtitle": "Discover and enroll in open courses from our global community",
+      "viewPublic": "Browse Public Catalog",
+      "viewMine": "View My Dashboard",
+      "createButton": "Create New Course",
+      "emptyMessage": "You're not enrolled in any courses yet. Browse our public catalog to start learning today!",
+      "searchPlaceholder": "Search for courses by title or subject..."
     }
   }
 }
+
+
